@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youngmin Sim</title>
+<meta name="description" content="Ph.D. Student @ KAIST School of Electrical Engineering. Wireless wearable and implantable biomedical systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1d1f;--sub:#5f6368;--line:#e6e6e8;--card:#fafafa;--link:#0b62c4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:800px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:1}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px;flex-wrap:wrap}
+nav a{color:var(--sub);font-size:14px}
+nav .name{color:var(--ink);font-weight:600;font-size:16px}
+nav div div{display:flex;gap:22px}
+header{display:flex;gap:32px;align-items:center;padding:56px 0 8px}
+.photo{width:140px;height:140px;border-radius:50%;object-fit:cover;flex:none}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+header p{margin:0;color:var(--sub)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{border:1px solid var(--line);border-radius:999px;padding:4px 13px;font-size:14px;color:var(--ink)}
+section{padding-top:52px}
+h2{font-size:20px;margin:0 0 16px}
+h3{font-size:15px;color:var(--sub);margin:24px 0 10px;font-weight:600}
+h2+h3{margin-top:0}
+h4{font-size:16px;line-height:1.4;margin:0 0 6px;font-weight:600}
+section p{margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;padding:10px}
+.card figcaption{border-top:1px solid var(--line);background:var(--card);padding:12px 16px;text-align:center;font-weight:600;font-size:15px}
+.pub{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:16px 20px;margin-bottom:12px}
+.pub p{margin:0 0 4px;font-size:15px;color:var(--sub)}
+.pub .me{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.pub b{color:var(--ink)}
+.pub .btn{display:inline-block;margin-top:6px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:2px 11px;font-size:14px;color:var(--ink)}
+.row{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row p{margin:0;font-size:15px;color:var(--sub)}
+.row .r{text-align:right;flex:none}
+.skill{position:relative;padding-left:150px}
+.skill b{position:absolute;left:0;color:var(--ink)}
+section .skill{font-size:15px;color:var(--sub);margin:0 0 10px}
+footer{margin-top:64px;padding:24px 0;border-top:1px solid var(--line);text-align:center;font-size:14px;color:var(--sub)}
+@media(max-width:620px){
+ header{flex-direction:column;align-items:flex-start;gap:20px;padding-top:36px}
+.skill{padding-left:0}.skill b{position:static;display:block}
+ .grid{grid-template-columns:1fr}
+ .row{flex-direction:column;gap:2px}.row .r{text-align:left}
+ nav .wrap{padding-top:8px;padding-bottom:8px;gap:4px 16px} nav div div{gap:16px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="#about">Youngmin Sim</a>
+<div><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a></div></div></nav>
+<main class="wrap">
+
+<header id="about">
+<img class="photo" src="photo.jpg" alt="Youngmin Sim">
+<div>
+<h1>Youngmin Sim</h1>
+<p>Integrated M.S./Ph.D. Student, advised by Prof. Kyeongha Kwon</p>
+<p>KAIST, School of Electrical Engineering</p>
+<div class="links">
+<a href="mailto:ymsim0@kaist.ac.kr">ymsim0@kaist.ac.kr</a>
+<a href="https://scholar.google.com/citations?user=5LSUm0YAAAAJ">Google Scholar</a>
+</div>
+</div>
+</header>
+
+<section id="research">
+<h2>Research Interests</h2>
+<p>I build wireless, body-worn and implantable systems that monitor physiological signals continuously. My work spans flexible circuit design, low-power Bluetooth firmware, and deep learning for biosignals.</p>
+<div class="grid">
+<figure class="card"><img src="fig-blood-flow.jpg" alt="Wireless blood flow sensor on a wrist, its folded multilayer structure, thermal image, circuit diagram and neural network"><figcaption>Wearable hemodynamic monitoring</figcaption></figure>
+<figure class="card"><img src="fig-wound.jpg" alt="Wound monitoring system: sensor layout on a wound, block diagram, calibration data and exploded view of the device"><figcaption>Wireless wound monitoring</figcaption></figure>
+</div>
+</section>
+
+<section id="publications">
+<h2>Publications</h2>
+<h3>Journal articles</h3>
+<article class="pub">
+<h4>Deep learning–integrated multilayer thermal gradient sensing platform for real-time blood flow monitoring</h4>
+<p><span class="me">Youngmin Sim</span>, Yosep Park, and Kyeongha Kwon</p>
+<p><b>Science Advances</b>, 12(6), eaea8902, 2026</p>
+<a class="btn" href="https://doi.org/10.1126/sciadv.aea8902">Paper</a>
+</article>
+<article class="pub">
+<h4>Adaptive electronics for photovoltaic, photoluminescent and photometric methods in power harvesting for wireless wearable sensors</h4>
+<p>Chanho Park, Do Yun Park, Haohui Zhang, Da Som Yang, Catherine R. Redden, Seonggwang Yoo, Tae Wan Park, Mingyu Zhou, Jae-Young Yoo, <span class="me">Youngmin Sim</span>, Abraham Vázquez-Guardado, Seung Yun Heo, Raudel Avila, Zhao-Bang Hou, Jiwon Kim, Hak-Young Ahn, Youngdo Kim, Seyong Oh, Jae-Hwan Kim, Jason Baek, Anthony Banks, Aimen F. Shaaban, Yonggang Huang, Kyeongha Kwon, and John A. Rogers</p>
+<p><b>Nature Communications</b>, 16, 5808, 2025</p>
+<a class="btn" href="https://doi.org/10.1038/s41467-025-60911-1">Paper</a>
+</article>
+<article class="pub">
+<h4>Recent Advances in Bioresorbable Biomedical Applications: From Materials to Devices</h4>
+<p>Do Yun Park, Hye-Min Lee, Su-Hwan Kim, <span class="me">Youngmin Sim</span>, Yoojin Kang, Gyu-rim Jang, Sara Kim, Kyeongha Kwon, and Hanjun Ryu</p>
+<p><b>Advanced Electronic Materials</b>, 11(10), 2400997, 2025 (Review)</p>
+<a class="btn" href="https://doi.org/10.1002/aelm.202400997">Paper</a>
+</article>
+<article class="pub">
+<h4>Materials and Device Designs for Wireless Monitoring of Temperature and Thermal Transport Properties of Wound Beds during Healing</h4>
+<p>Hanjun Ryu†, Joseph W. Song†, Haiwen Luan†, <span class="me">Youngmin Sim</span>†, Sung Soo Kwak, Hokyung Jang, Young Jin Jo, Hong-Joon Yoon, Hyoyoung Jeong, Jaeho Shin, Do Yun Park, Kyeongha Kwon, Guillermo Antonio Ameer, and John A. Rogers <i>(†co-first authors)</i></p>
+<p><b>Advanced Healthcare Materials</b>, 13(5), 2302797, 2024</p>
+<a class="btn" href="https://doi.org/10.1002/adhm.202302797">Paper</a>
+</article>
+<h3>Preprint</h3>
+<article class="pub">
+<h4>On the limits and opportunities of AI reviewers: Reviewing the reviews of Nature-family papers with 45 expert scientists</h4>
+<p>Seungone Kim, Dongkeun Yoon, Kiril Gashteovski, …, <span class="me">Young Min Sim</span>, …, Sean Welleck, and Graham Neubig</p>
+<p><b>arXiv</b>:2605.20668, 2026</p>
+<a class="btn" href="https://arxiv.org/abs/2605.20668">arXiv</a>
+</article>
+<h3>Patent application</h3>
+<article class="pub">
+<h4>Electronic device and method of estimating blood flow information using the same</h4>
+<p>Bok Soon Kwon, Kyeongha Kwon, Do Yun Park, <span class="me">Young Min Sim</span>, Chulyoon Jung, Sang Kyu Kim, Sungho Kim, So Young Lee, Ho Taik Lee, and Hong Soon Rhee</p>
+<p><b>US 2024/0172947 A1</b>, Samsung Electronics and KAIST, published May 2024</p>
+<a class="btn" href="https://patents.justia.com/patent/20240172947">Patent</a>
+</article>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="row"><div><h4>Integrated M.S./Ph.D. in Electrical Engineering</h4><p>Korea Advanced Institute of Science and Technology (KAIST)</p></div><div class="r"><p>Fall 2021 – Present</p><p>Advisor: Prof. Kyeongha Kwon</p></div></div>
+<div class="row"><div><h4>B.S. in Electrical Engineering</h4><p>Korea Advanced Institute of Science and Technology (KAIST)</p></div><div class="r"><p>Mar. 2017 – Aug. 2021</p><p>Minor in School of Computing</p></div></div>
+</section>
+
+<section id="experience">
+<h2>Work Experience</h2>
+<div class="row"><div><h4>Undergraduate Research Intern</h4><p>Circuits, Architecture, Systems, Technology Lab (CAST Lab), KAIST</p></div><div class="r"><p>Summer 2020 – Winter 2021</p></div></div>
+<div class="row"><div><h4>Intern, SoC DV Team</h4><p>SK Hynix</p></div><div class="r"><p>Jun. 2019 – Aug. 2019</p></div></div>
+</section>
+
+<section id="awards">
+<h2>Awards</h2>
+<div class="row"><div><h4>Outstanding Presentation Paper Award</h4><p>The Korean Sensors Society</p></div><div class="r"><p>Mar. 2026</p></div></div>
+<div class="row"><div><h4>Outstanding Paper Award for Graduate Students</h4><p>KAIST</p></div><div class="r"><p>2024</p></div></div>
+<div class="row"><div><h4>Outstanding Teaching Assistant Award</h4><p>Digital System Design, KAIST</p></div><div class="r"><p>2022</p></div></div>
+</section>
+
+<section id="teaching">
+<h2>Teaching Assistant @ KAIST</h2>
+<div class="row"><div><h4>Digital System Design</h4><p>Head TA (from Spring 2023)</p></div><div class="r"><p>Spring 2022, Spring 2023, Fall 2023,</p><p>Spring 2024, Spring 2025</p></div></div>
+<div class="row"><div><h4>Electronic Circuits</h4><p>Head TA</p></div><div class="r"><p>Fall 2022, Fall 2024</p></div></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="skill"><b>Hardware</b>Flexible PCB design, analog front-end circuits, wireless power transfer, Altium Designer, AutoCAD</p>
+<p class="skill"><b>Firmware</b>C, Nordic nRF-series SoCs, Bluetooth Low Energy, Enhanced ShockBurst</p>
+<p class="skill"><b>Machine learning</b>PyTorch, on-device inference</p>
+<p class="skill"><b>Mobile</b>Android app development (Java)</p>
+</section>
+
+</main>
+<footer>© 2026 Youngmin Sim<br><small>Figures from Sim et al., Sci. Adv. 2026 (Fig. 2) and Ryu et al., Adv. Healthcare Mater. 2024 (Fig. 1), CC BY 4.0</small></footer>
+</body>
+</html>
